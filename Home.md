@@ -1,8 +1,11 @@
 Desenvolvedores do projeto:
 
 Láudrin Rei Garralaga (Líder)
+
 Caiã Ceron Silva
+
 Luiz Felipe Picoli
+
 Professor: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
 
 Orientador informal: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
@@ -10,8 +13,11 @@ Orientador informal: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
 E-mail para contato:
 
 caiaceron@gmail.com
+
 laudrin.garralaga@outlook.com
+
 felipedelibra@hotmail.com
+
 
 Motivação/Justificativa
 
