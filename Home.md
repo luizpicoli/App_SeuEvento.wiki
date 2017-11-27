@@ -1,5 +1,7 @@
 ![logo](https://poa.tchelinux.org/images/senac.png)
 
+
+
 ### **Desenvolvedores do projeto:**
 
 Láudrin Rei Garralaga(Líder)
@@ -12,7 +14,7 @@ Professor: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
 
 Orientador informal: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
 
-E-mail para contato:* 
+### **E-mail para contato:**
 
 caiaceron@gmail.com
 
@@ -42,11 +44,13 @@ A seguir são descritos os objetivos específicos do sistema:
 * Desenvolver área administrativa
 * Desenvolver manual de utilização
 * Estudar práticas para depuração de código
-* Divisão de tarefas
 
-Luiz Felipe : Atualizar conteúdo da Wiki, dos diagramas e do banco de dados, responsável por atualizar o caderno de campo.
-Caiã Ceron: Atuar no desenvolvimento front-end e back-end (Aplicativo)
-Láudrin Rei Garralaga (Líder): : Atuar no desenvolvimento front-end e back-end (Área administrativa)
+### **Divisão de tarefas** 
+
+
+* **Luiz Felipe**: Atualizar conteúdo da Wiki, dos diagramas e do banco de dados, responsável por atualizar o caderno de campo.
+* **Caiã Ceron**: Atuar no desenvolvimento front-end e back-end (Aplicativo)
+* **Láudrin Rei Garralaga (Líder)**: : Atuar no desenvolvimento front-end e back-end (Área administrativa)
 
 ### **Requisitos funcionais**
 
