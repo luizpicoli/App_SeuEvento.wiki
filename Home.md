@@ -64,7 +64,7 @@ A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do
 6-Emitir relatórios
 7-Requisitos não funcionais
 
-### **requisitos não funcionai :**
+### **Requisitos não funcional :**
 
 1-Validação de formulários
 2-Bloquear acesso em páginas especificas sem autenticação do usuário
