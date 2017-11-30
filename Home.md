@@ -1,31 +1,31 @@
 ![logo](https://poa.tchelinux.org/images/senac.png)
 
+# **App SeuEvento** 
 
+### **Desenvolvedores do Projeto:**
 
-### **Desenvolvedores do projeto:**
+- Láudrin Rei Garralaga (Líder)
 
-Láudrin Rei Garralaga(Líder)
+- Caiã Ceron Silva
 
-Caiã Ceron Silva
+- Luiz Felipe Picoli
 
-Luiz Felipe Picoli
+#### **Professor:** Prof. Dr. LUZZARDI, Paulo Roberto Gomes
 
-Professor: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
-
-Orientador informal: Prof. Dr. LUZZARDI, Paulo Roberto Gomes
+#### **Orientador informal:** Prof. Dr. LUZZARDI, Paulo Roberto Gomes
 
 ### **E-mail para contato:**
 
-caiaceron@gmail.com
+- caiaceron@gmail.com
 
-laudrin.garralaga@outlook.com
+- laudrin.garralaga@outlook.com
 
-felipedelibra@hotmail.com
+- felipedelibra@hotmail.com
 
 
 ### **Motivação/Justificativa**
 
-Houve um interesse na contratação do grupo pela empresa “Aplicativo para eventos” para as pessoas podem criar eventos e convidar e compartilhar outros amigos.
+Houve um interesse na contratação do grupo pela empresa “SA Eventos” para desenvolver um aplicativo onde serão divulgados eventos e que tive-se a funcionalidade de convidar pessoas para um determinado evento.
 Objetivo geral
 
 A proposta do projeto tem como objetivo geral desenvolver um aplicado de eventos voltado para o mercado de eventos, será em forma de um aplicativo android  e terá o foco para promover eventos.
@@ -35,8 +35,8 @@ A proposta do projeto tem como objetivo geral desenvolver um aplicado de eventos
 A seguir são descritos os objetivos específicos do sistema:
 
 * Aprofundar os conhecimentos na linguagem PHP
-* Aprofundar os conhecimentos no Framework Laravel
-* Aprofundar o conhecimento no desenvolvimento de aplicativos android
+* Aprofundar os conhecimentos no _Framework_ _Laravel_
+* Aprofundar o conhecimento no desenvolvimento de aplicativos _android_
 * Melhorar a dinâmica de grupo
 * Desenvolver diagrama ER
 * Desenvolver diagrama de caso de usos
@@ -48,29 +48,80 @@ A seguir são descritos os objetivos específicos do sistema:
 ### **Divisão de tarefas** 
 
 
-* **Luiz Felipe**: Atualizar conteúdo da Wiki, dos diagramas e do banco de dados, responsável por atualizar o caderno de campo.
-* **Caiã Ceron**: Atuar no desenvolvimento front-end e back-end (Aplicativo)
-* **Láudrin Rei Garralaga (Líder)**: : Atuar no desenvolvimento front-end e back-end (Área administrativa)
+* **Luiz Felipe**: Atualizar conteúdo da _Wiki_, dos diagramas e do banco de dados, responsável por atualizar o caderno de campo.
+* **Caiã Ceron**: Atuar no desenvolvimento _front-end_ e _back-end_ (Aplicativo)
+* **Láudrin Rei Garralaga (Líder)**: : Atuar no desenvolvimento _front-end_ e _back-end_ (Área administrativa)
 
 ### **Requisitos funcionais**
-
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
 
 1-Cadastrar evento (Área administrativa)
-2-Alterar informações dos eventos (Área administrativa)
-3-Excluir eventos (Área administrativa)
-4-Cadastrar evento (Área do usuário)
-5-Pesquisar por evento (Área do usuário)
-6-Emitir relatórios
-7-Requisitos não funcionais
 
-### **Requisitos não funcional :**
+2-Alterar informações dos eventos (Área administrativa)
+
+3-Excluir eventos (Área administrativa)
+
+4-Pesquisar por evento (Área administrativa)
+
+5-Cadastrar evento (Área do usuário)
+
+6-Pesquisar por evento (Área do usuário)
+
+7-Enviar Convite (Área do usuário)
+
+8-Emitir relatórios
+
+### **Requisitos não funcionais**
+A seguir, os requisitos não funcionais que foram definidos para o desenvolvimento do sistema: 
 
 1-Validação de formulários
-2-Bloquear acesso em páginas especificas sem autenticação do usuário
-3-O banco de dados deverá possuir flags em determinadas tabelas a fim de evitar perda de integridade dos dados
-4-As senhas tanto de usuários quanto de clientes devem ser criptografadas.
 
+2-Bloquear acesso em páginas especificas sem autenticação do usuário
+
+3-O banco de dados deverá possuir _flags_ em determinadas tabelas a fim de evitar perda de integridade dos dados
+
+4-A senha do administrador deve ser criptografadas.
+
+### **Diagrama de caso de uso** 
+A seguir, o diagrama representando as atividade de cada tipo de usuário dentro do sistema 
+
+<p align="center">
+Figura 1 - Diagrama de Casos de Uso
+</p> 
+
+![diagrama de caso de uso](https://github.com/luizpicoli/App_SeuEvento/blob/master/UseCase%20Diagram0.png)
+
+### **Diagrama ER** 
+A seguir, o diagrama representando a estrutura do banco de dados do sistema
+
+<p align="center">
+Figura 2 - Diagrama entidade-relacionamento
+</p>  
+
+![Diagrama ER](https://github.com/luizpicoli/App_SeuEvento/blob/master/Banco%20App_SeuEvento.png)
+
+ ### **Cronograma** 
+A seguir, o cronograma mostrando o progresso do desenvolvimento
+
+|              Atividades                    |  Outubro  |  Novembro  |  Dezembro  |  
+|:------------------------------------------:|:----------:|:----------:|:---------:|
+|Levantamento de requisitos                  |**>**       |**O**       |           |
+|Diagrama de caso de uso                     |**>**       |**O**       |           |
+|Diagrama E.R                                |**>**       |**O**       |           |
+|Atualização da Wiki                         |**>**       |**>**       |**>**      |
+|Atualização do Readme                       |**>**       |**>**       |**>**      | 
+|Desenvolver área administrativa             |**>**       |**>**       |**>**      |
+|Desenvolver área de usuário                 |**>**       |**>**       |**>**      |
+|Implementar relatórios                      |**>**       |**>**       |**>**      |
+
+
+
+|Legendas        |   |
+|:--------------:|:-:|
+|  Em andamento  | **>** |
+|  Concluido     | **O** |
+|  Atrasado      | **<** |
+ 
 
 
  
