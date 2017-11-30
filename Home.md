@@ -26,7 +26,8 @@
 ### **Motivação/Justificativa**
 
 Houve um interesse na contratação do grupo pela empresa “SA Eventos” para desenvolver um aplicativo onde serão divulgados eventos e que tive-se a funcionalidade de convidar pessoas para um determinado evento.
-Objetivo geral
+
+### **Objetivo geral**
 
 A proposta do projeto tem como objetivo geral desenvolver um aplicado de eventos voltado para o mercado de eventos, será em forma de um aplicativo android  e terá o foco para promover eventos.
 
