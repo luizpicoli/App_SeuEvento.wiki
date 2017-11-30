@@ -48,10 +48,9 @@ A seguir são descritos os objetivos específicos do sistema:
 
 ### **Divisão de tarefas** 
 
-
-* **Luiz Felipe**: Atualizar conteúdo da _Wiki_, dos diagramas e do banco de dados, responsável por atualizar o caderno de campo.
-* **Caiã Ceron**: Atuar no desenvolvimento _front-end_ e _back-end_ (Aplicativo)
 * **Láudrin Rei Garralaga (Líder)**: : Atuar no desenvolvimento _front-end_ e _back-end_ (Área administrativa)
+* **Caiã Ceron**: Atuar no desenvolvimento _front-end_ e _back-end_ (Aplicativo)
+* **Luiz Felipe**: Atualizar conteúdo da _Wiki_, dos diagramas e do banco de dados, responsável por atualizar o caderno de campo.
 
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
