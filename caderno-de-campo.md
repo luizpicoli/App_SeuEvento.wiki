@@ -15,3 +15,12 @@ Dia 30 - Luiz Felipe atualizou a wiki, atualização dos diagramas.
 - Láudrin Colocou o código da área administrativa no github.
 - Láudrin editou o readme.
 - Reunião de andamento do projeto.
+
+### **Dezembro**
+
+Dia 6 - Láudrin atualizado a área administrativa.
+
+Dia 9 - Caiã finalizou o código da área de usuário.
+
+Dia 11 - Láudrin atualizou a wiki e o readme.
+- Adicionou o código da área do usuário no github.
