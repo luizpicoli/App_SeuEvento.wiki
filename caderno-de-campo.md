@@ -18,7 +18,7 @@ Dia 30 - Luiz Felipe atualizou a wiki, atualização dos diagramas.
 
 ### **Dezembro**
 
-Dia 6 - Láudrin atualizado a área administrativa.
+Dia 6 - Láudrin atualizou a área administrativa.
 
 Dia 9 - Caiã finalizou o código da área de usuário.
 
