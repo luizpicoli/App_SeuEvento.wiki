@@ -18,6 +18,7 @@ Dia 30 - Luiz Felipe atualizou a wiki, atualização dos diagramas.
 
 ### **Dezembro**
 Dia 4 - Caiã começou a desenvolver o e-mail do app.
+
 Dia 6 - Láudrin atualizou a área administrativa.
 - Caiã terminou a desenvolver a parte do e-mail do app.
 
