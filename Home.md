@@ -1,6 +1,6 @@
 ![logo](https://poa.tchelinux.org/images/senac.png)
 
-# **App SeuEvento** 
+# **App Seu Evento** 
 
 ### **Desenvolvedores do Projeto:**
 
