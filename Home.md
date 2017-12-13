@@ -55,7 +55,7 @@ A seguir são descritos os objetivos específicos do sistema:
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
 
-1-**Cadastrar eventoS (Área administrativa)**
+1-**Cadastrar eventos (Área administrativa)**
 
 2-**Alterar informações dos eventos (Área administrativa)**
 
