@@ -25,11 +25,11 @@
 
 ### **Motivação/Justificativa**
 
-Houve um interesse na contratação do grupo pela empresa “SA Eventos” para desenvolver um aplicativo onde serão divulgados eventos e que tive-se a funcionalidade de convidar pessoas para um determinado evento.
+Houve um interesse na contratação do grupo pela empresa “SA Eventos” para desenvolver um aplicativo onde serão divulgados eventos, e que tive-se a funcionalidade de convidar pessoas para um determinado evento.
 
 ### **Objetivo geral**
 
-A proposta do projeto tem como objetivo geral desenvolver um aplicado de eventos voltado para o mercado de eventos, será em forma de um aplicativo android  e terá o foco para promover eventos.
+O projeto tem como objetivo geral desenvolver um aplicado de eventos voltado para o mercado de eventos, será em forma de um aplicativo android  e terá o foco para promover eventos.
 
 ### **Objetivos específicos**
 
@@ -55,17 +55,17 @@ A seguir são descritos os objetivos específicos do sistema:
 ### **Requisitos funcionais**
 A seguir, os requisitos funcionais que foram definidos para o desenvolvimento do sistema:
 
-1-**Cadastrar evento (Área administrativa)**
+1-**Cadastrar eventoS (Área administrativa)**
 
 2-**Alterar informações dos eventos (Área administrativa)**
 
 3-**Excluir eventos (Área administrativa)**
 
-4-**Pesquisar por evento (Área administrativa)**
+4-**Pesquisar por eventos (Área administrativa)**
 
-5-**Cadastrar evento (Área do usuário)**
+5-**Cadastrar eventos (Área do usuário)**
 
-6-Pesquisar por evento (Área do usuário)
+6-Pesquisar por eventos (Área do usuário)
 
 7-**Enviar Convite (Área do usuário)**
 
@@ -82,7 +82,7 @@ A seguir, os requisitos não funcionais que foram definidos para o desenvolvimen
 
 3-O banco de dados deverá possuir _flags_ em determinadas tabelas a fim de evitar perda de integridade dos dados
 
-4-A senha do administrador deve ser criptografadas.
+4-A senha do administrador deve ser criptografada.
 
 ### **Diagrama de caso de uso** 
 A seguir, o diagrama representando as atividade de cada tipo de usuário dentro do sistema 
